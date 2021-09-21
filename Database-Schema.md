@@ -1,1 +1,1 @@
-![Database](file:///Users/curtisbridge/Desktop/Screen%20Shot%202021-09-21%20at%2011.44.16%20AM.png)
+[database schema](https://dbdiagram.io/d/6137e1f6825b5b0146f791a6)
