@@ -7,10 +7,11 @@
 * `POST /api/users` User Sign up
 * `PUT /api/users/:userId` Update user and return updated user
 * `GET /api/users` Return list of users
-* `GET /api/users/videos` Return a list of videos for a specific user
+* `GET /api/users/:userId/videos` Return a list of videos for a specific user
+* `GET /api/users/video
 
 ## Videos
-* `GET /api/videos` Get a list of videos from people you subscribe
+* `GET /api/videos` Get a list of videos
 * `GET /api/videos/:videoId` Get a specific video
 
 ## Comments 
