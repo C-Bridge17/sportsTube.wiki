@@ -7,16 +7,21 @@
 * `POST /api/users` User Sign up
 * `PUT /api/users/:userId` Update user and return updated user
 * `GET /api/users` Return list of users
+* `GET /api/users/videos` Return a list of videos for a specific user
+
+## Videos
+* `GET /api/videos` Get a list of videos from people you subscribe
+* `GET /api/videos/:videoId` Get a specific video
 
 ## Comments 
-* `GET /api/video/:videoId/comments` Return a list of comments for a specific video
-* `POST /api/video/:videoId/comments` Add a comment to an image and return comment
+* `GET /api/videos/:videoId/comments` Return a list of comments for a specific video
+* `POST /api/videos/:videoId/comments` Add a comment to an image and return comment
 * `PUT /api/comments/:commentId` Edit a comment and return updated comment
 * `DELETE /api/comments/:commentId` Remove a comment from the database and return updated list of comments
 
 ## Playlists
 * `GET /api/users/:userId/playlist` Return a list of playlists for a user
-* `POST /api/video/:videoId/playlists/:playlistId` Add a video to a specific playlist owned by the session user
+* `POST /api/videos/:videoId/playlists/:playlistId` Add a video to a specific playlist owned by the session user
 * `POST /api/playlists` Add a new playlist to the session users playlist return playlists
 * `PUT /api/playlists/:playlistsId` Edit name of the playlists return list of playlists
 * `DELETE /api/playlists/:playlistId` Remove a playlist form the users playlists
@@ -26,9 +31,9 @@
 ## Likes 
 
 ### Videos
-* `GET /api/video/:videoId/likes` return a list of likes on a specific video
-* `POST /api/video/:videoId/likes` Add a like to a video and return likes
-* `DELETE /api/video/:videoId/likes` Remove a like from a video and return likes
+* `GET /api/videos/:videoId/likes` return a list of likes on a specific video
+* `POST /api/videos/:videoId/likes` Add a like to a video and return likes
+* `DELETE /api/videos/:videoId/likes` Remove a like from a video and return likes
 
 ### Comments
 * `GET /api/comments/:commentId/likes` return a list of like on a specific comment
