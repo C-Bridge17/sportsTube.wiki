@@ -8,3 +8,14 @@
    * Comment on video
    * Like videos/comments
    * Add videos to their playlists
+
+# Comments
+* Users are able to leave comments on videos
+* Users are able to delete their own comments on videos
+* Users are able to edit their own comments on videos
+
+# Playlists
+* Users are able to make their own playlists
+* Users are able to add/delete videos from their playlists
+* Users are able to update playlists names
+* Users are able to delete playlists 
