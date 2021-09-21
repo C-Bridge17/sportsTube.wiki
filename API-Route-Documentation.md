@@ -14,6 +14,13 @@
 * `PUT /api/comments/:commentId` Edit a comment and return updated comment
 * `DELETE /api/comments/:commentId` Remove a comment from the database and return updated list of comments
 
+## Playlists
+* `GET /api/users/:userId/playlist` Return a list of playlists for a user
+* `POST /api/video/:videoId/playlists/:playlistId` Add a video to a specific playlist owned by the session user
+* `POST /api/playlists` Add a new playlist to the session users playlist return playlists
+* `PUT /api/playlists/:playlistsId` Edit name of the playlists return list of playlists
+* `DELETE /api/playlists/:playlistId` Remove a playlist form the users playlists
+
 ## Likes 
 
 ### Videos
