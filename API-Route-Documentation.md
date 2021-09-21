@@ -20,6 +20,8 @@
 * `POST /api/playlists` Add a new playlist to the session users playlist return playlists
 * `PUT /api/playlists/:playlistsId` Edit name of the playlists return list of playlists
 * `DELETE /api/playlists/:playlistId` Remove a playlist form the users playlists
+* `DELETE /api/playlists/:playlistId/video/:videoId` Remove a video form the users playlists
+
 
 ## Likes 
 
