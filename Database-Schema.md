@@ -1,1 +1,1 @@
-[database schema](https://dbdiagram.io/d/6137e1f6825b5b0146f791a6)
+![](https://github.com/C-Bridge17/sportsTube/blob/main/Wiki/Screen%20Shot%202021-09-21%20at%2012.17.03%20PM.png)
