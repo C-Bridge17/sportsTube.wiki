@@ -1,1 +1,1 @@
-![](https://github.com/C-Bridge17/sportsTube/blob/main/Wiki/Screen%20Shot%202021-09-21%20at%2012.28.01%20PM.png)
+![](https://github.com/C-Bridge17/sportsTube/blob/main/Wiki/Screen%20Shot%202021-09-21%20at%201.11.38%20PM.png)
