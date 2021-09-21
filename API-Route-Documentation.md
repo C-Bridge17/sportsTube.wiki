@@ -5,7 +5,7 @@
 * `POST /api/session` User log in 
 * `DELETE /api/session` User log out
 * `POST /api/users` User Sign up
-* `POST /api/users/:userId` Update user and return updated user
+* `PUT /api/users/:userId` Update user and return updated user
 * `GET /api/users` Return list of users
 
 ## Comments 
