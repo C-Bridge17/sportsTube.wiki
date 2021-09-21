@@ -8,8 +8,32 @@
 * `POST /api/users/:userId` Update user and return updated user
 * `GET /api/users` Return list of users
 
-## Subscriptions
-* `GET /api/subscriptions/userId` Returns a list of users a user subscribes to
+## Comments 
+* `GET /api/video/:videoId/comments` Return a list of comments for a specific video
+* `POST /api/video/:videoId/comments` Add a comment to an image and return comment
+* `PUT /api/comments/:commentId` Edit a comment and return updated comment
+* `DELETE /api/comments/:commentId` Remove a comment from the database and return updated list of comments
 
-## Subscribers
-* `GET /api/subscribers/userId` Returns a list of users a user  
+## Likes 
+
+### Videos
+* `GET /api/video/:videoId/likes` return a list of likes on a specific video
+* `POST /api/video/:videoId/likes` Add a like to a video and return likes
+* `DELETE /api/video/:videoId/likes` Remove a like from a video and return likes
+
+### Comments
+* `GET /api/comments/:commentId/likes` return a list of like on a specific comment
+* `POST /api/comments/:commentId/likes` add a like to a comment and return like
+* `DELETE /api/comments/:commentId/likes` Remove a like from a comment and return likes
+
+
+
+## Subscriptions
+* `GET /api/users/:userId/subscriptions` Returns a list of users a user subscribes to
+* `GET /api/users/:userId/subscribers` Return a list of users that subscribe to a user
+* `POST /api/users/:userId/subscriptions` Add a user for the session user to follow and return user
+* `DELETE /api/users/:userId/subscriptions` Remove a user form the session users subscriptions
+
+
+
+
