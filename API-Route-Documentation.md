@@ -5,10 +5,7 @@
 * `POST /api/session` User log in 
 * `DELETE /api/session` User log out
 * `POST /api/users` User Sign up
-* `PUT /api/users/:userId` Update user and return updated user
 * `GET /api/users` Return list of users
-* `GET /api/users/:userId/videos` Return a list of videos for a specific user
-* `GET /api/users/video
 
 ## Videos
 * `GET /api/videos` Get a list of videos
@@ -22,11 +19,11 @@
 
 ## Playlists
 * `GET /api/users/:userId/playlist` Return a list of playlists for a user
-* `POST /api/videos/:videoId/playlists/:playlistId` Add a video to a specific playlist owned by the session user
+* `POST /api//playlists/video` Add a video to a specific playlist owned by the session user
 * `POST /api/playlists` Add a new playlist to the session users playlist return playlists
 * `PUT /api/playlists/:playlistsId` Edit name of the playlists return list of playlists
 * `DELETE /api/playlists/:playlistId` Remove a playlist form the users playlists
-* `DELETE /api/playlists/:playlistId/video/:videoId` Remove a video form the users playlists
+* `DELETE /api/playlists/:playlistJoinsId` Remove a video form the users playlists
 
 
 ## Likes 
