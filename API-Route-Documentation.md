@@ -9,7 +9,6 @@
 
 ## Videos
 * `GET /api/videos` Get a list of videos
-* `GET /api/videos/:videoId` Get a specific video
 
 ## Comments 
 * `GET /api/videos/:videoId/comments` Return a list of comments for a specific video
@@ -26,7 +25,7 @@
 * `DELETE /api/playlists/:playlistJoinsId` Remove a video form the users playlists
 
 
-## Likes 
+## Likes WIP
 
 ### Videos
 * `GET /api/videos/:videoId/likes` return a list of likes on a specific video
@@ -40,7 +39,7 @@
 
 
 
-## Subscriptions
+## Subscriptions WIP
 * `GET /api/users/:userId/subscriptions` Returns a list of users a user subscribes to
 * `GET /api/users/:userId/subscribers` Return a list of users that subscribe to a user
 * `POST /api/users/:userId/subscriptions` Add a user for the session user to follow and return user
